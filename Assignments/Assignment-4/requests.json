@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "studentName": "Ritu",
+    "email": "ritu@gmail.com",
+    "category": "IT Support",
+    "description": "College Wi-Fi is not working",
+    "priority": "High"
+  }
+]
